@@ -15,7 +15,7 @@
   ```
 
 ## 5. Requirements
-- **Unity Version:** 2020.3 LTS or newer (tested up to 2022.3)
+- **Unity Version:** Tested on Unity 2019.4.31f1 and 2022.3.22f1
 - **Dependencies:** None (uses only Unity’s built-in Editor API)
 - **Platform:** Editor only (not available at runtime)
 
