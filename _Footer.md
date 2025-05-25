@@ -1,0 +1,1 @@
+Script made with the help of AI by Levath :3
