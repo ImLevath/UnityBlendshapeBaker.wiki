@@ -1,1 +1,1 @@
-Script made with the help of AI by Levath :3
+Script made by Levath :3
