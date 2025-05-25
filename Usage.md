@@ -2,6 +2,7 @@
 
 - Select a GameObject in your scene with a `SkinnedMeshRenderer` component.
 - In the Inspector, set the blendshape sliders to the desired pose.
+- You **will** need to place the skeleton inside the body (as a child). The script and FBX exporter might not work if you don't do this.
 
 ## 2. Bake the Blendshapes
 
